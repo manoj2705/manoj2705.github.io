@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Talasila Manoj, an Electronics and Communication Engineering graduate from KL University. Explore projects in traffic simulation, email automation, and property price prediction.">
+  <meta name="theme-color" content="#10191b">
+  <title>Talasila Manoj · Engineering Portfolio</title>
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Talasila Manoj | Engineering Portfolio">
+  <meta property="og:description" content="Talasila Manoj, an Electronics and Communication Engineering graduate from KL University. Explore projects in traffic simulation, email automation, and property price prediction.">
+  <meta property="og:url" content="https://manoj2705.github.io/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://manoj2705.github.io/", "mainEntity": {"@type": "Person", "name": "Talasila Manoj", "url": "https://manoj2705.github.io/", "sameAs": ["https://github.com/manoj2705"]}}</script>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="mark" href="#main" aria-label="Talasila Manoj, home">TM<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="https://github.com/manoj2705">GitHub</a>
+  </nav>
+</header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="intro">
+    <div>
+      <p class="kicker">Engineering portfolio</p>
+      <h1 id="intro">Talasila<br>Manoj<span>.</span></h1>
+      <p class="lede">I’m an Electronics and Communication Engineering graduate exploring how software and data can solve practical problems.</p>
+      <a class="button" href="#work">View my projects</a>
+    </div>
+    <figure class="hero-art">
+      <svg viewBox="0 0 528 410" role="img" aria-labelledby="junction-title junction-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="junction-title">An overhead illustration of a signalized crossroads</title>
+        <desc id="junction-desc">Four road approaches meet around pedestrian crossings. Mint and amber paths represent different traffic movements.</desc>
+        <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#253539" stroke-width="1"/></pattern></defs>
+        <rect width="528" height="410" fill="#142225"/><rect width="528" height="410" fill="url(#grid)"/>
+        <path d="M0 147H208V0H320V147H528V263H320V410H208V263H0Z" fill="#2a383b" stroke="#506065" stroke-width="1"/>
+        <path d="M0 205H191M337 205H528M264 0V130M264 280V410" stroke="#718685" stroke-dasharray="10 12" fill="none" stroke-width="2"/>
+        <g stroke="#eaf1df" stroke-width="2" stroke-dasharray="4 6" opacity=".8">
+          <path d="M224 131H304M224 279H304M192 166V246M337 166V246"/>
+          <path d="M224 137H304M224 273H304M198 166V246M331 166V246"/>
+        </g>
+        <path d="M10 225H213Q266 225 290 179Q298 162 298 134V6" fill="none" stroke="#a9ecd3" stroke-width="3"/>
+        <path d="M510 184H316Q266 184 247 227Q238 246 238 282V403" fill="none" stroke="#efbd92" stroke-width="3" stroke-dasharray="7 7"/>
+        <g fill="#a9ecd3"><rect x="125" y="216" width="25" height="17" rx="5"/><rect x="286" y="45" width="16" height="29" rx="5"/><circle cx="198" cy="291" r="4"/><circle cx="338" cy="120" r="4"/></g>
+        <g fill="#efbd92"><rect x="407" y="176" width="30" height="16" rx="5"/><rect x="230" y="328" width="16" height="26" rx="5"/><circle cx="190" cy="118" r="4"/><circle cx="340" cy="292" r="4"/></g>
+        <g fill="#cad9d4" font-family="monospace" font-size="11">
+          <text x="25" y="30">MODEL / 01</text><text x="25" y="385">SIMULATED SCHOOL-ZONE JUNCTION</text>
+          <text x="466" y="385">SUMO</text>
+        </g>
+      </svg>
+      <figcaption>From Green Light Stress Lab</figcaption>
+    </figure>
+  </section>
+
+  <section id="work" class="section" aria-labelledby="work-title">
+    <div class="section-heading"><p class="kicker">Selected work</p><h2 id="work-title">Projects</h2></div>
+    <article class="feature">
+      <div class="feature-copy">
+        <p class="tag">Simulation · Python · SUMO</p>
+        <h3>Green Light Stress Lab</h3>
+        <p>A school-zone traffic simulator that checks whether a proposed signal plan reduces stops at the expense of people waiting on side roads, riding buses, or walking.</p>
+        <p>I compared three timing plans across normal traffic, rush hour, and school dismissal. All nine runs completed in Google Colab using synthetic traffic.</p>
+        <p class="small">An independent experiment inspired by <a href="https://sites.research.google/gr/greenlight/">Google Research’s Green Light project</a>. It does not control real signals or use Google Maps data.</p>
+      </div>
+      <div class="result">
+        <p class="tag">School dismissal scenario</p>
+        <h4>Fewer stops, longer waits</h4>
+        <div class="metrics">
+          <div><strong>221 → 214</strong><span>Vehicle stops</span></div>
+          <div><strong>39 → 48 s</strong><span>Side-road wait, 95th percentile</span></div>
+        </div>
+        <p>Main-road priority was flagged. A more balanced plan passed the demo limits in all three scenarios.</p>
+      </div>
+    </article>
+    <div class="secondary">
+      <article class="project">
+        <p class="tag">Workflows · Python · Gmail API</p>
+        <h3>Inbox Review Agent</h3>
+        <p>A rules-based tool that flags messages likely to need a reply or contain a deadline, then shows suggested replies in a local report. It never sends mail.</p>
+        <p class="small">The read-only Gmail integration passed 10 tests using sample data and simulated API responses. Live Gmail access hasn’t been verified.</p>
+        <!-- INBOX_PROJECT_LINKS -->
+      </article>
+      <article class="project">
+        <p class="tag">Public GitHub project</p>
+        <h3>Land Property Price Prediction</h3>
+        <p>A property-price prediction project listed on my GitHub profile.</p>
+        <a class="textlink" href="https://github.com/manoj2705/Land-Property-Price-Prediction.github.io">View repository</a>
+      </article>
+    </div>
+  </section>
+  <section id="about" class="section about" aria-labelledby="about-title">
+    <div><p class="kicker">Background</p><h2 id="about-title">About me</h2></div>
+    <div class="about-content">
+      <p>I graduated from KL University with a B.Tech in Electronics and Communication Engineering (2022–2026). I’m interested in the overlap between electronics, data analysis, and software development.</p>
+      <!-- CV_VERIFIED_CONTENT -->
+      <a class="textlink" href="https://github.com/manoj2705">Find me on GitHub</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot"><p>Talasila Manoj</p><a href="#main">Back to top</a></footer>
+</body>
+</html>
